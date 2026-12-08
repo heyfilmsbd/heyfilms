@@ -173,7 +173,6 @@ h2{font-size:clamp(32px,5.4vw,60px);line-height:1.05;margin:0;font-weight:500;le
 .ph::before{content:"";position:absolute;top:0;left:-5px;border:5px solid transparent;border-top:8px solid var(--acc2)}
 .gv{position:relative;margin-bottom:18px;overflow:hidden;background:#1b1b1b;border:1px solid var(--line)}
 .gv img{display:block;width:100%;height:auto;transition:filter .2s}
-.gv::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,#fff,transparent);opacity:.55;z-index:2;animation:scan 3.6s linear infinite}
 @keyframes scan{from{transform:translateY(0)}to{transform:translateY(230px)}}
 .live{position:absolute;left:10px;top:10px;z-index:3;font-size:10px;letter-spacing:.2em;text-transform:uppercase;background:rgba(11,11,12,.75);padding:5px 9px;display:flex;align-items:center;gap:7px}
 .live i{width:6px;height:6px;border-radius:50%;background:#fff;animation:p 1.2s infinite}
@@ -306,7 +305,8 @@ button.cta:disabled{opacity:.5;cursor:default;transform:none}
 /* colour grade playground */
 .gv{aspect-ratio:4/3;background:#0e0e0f}
 .gv canvas{display:block;width:100%;height:100%}
-.gl-note{margin:-4px 0 14px;font-size:12px;line-height:1.55;color:var(--muted)}
+.gl-note{margin:2px 0 20px;padding-left:14px;border-left:1px solid var(--acc);font-family:"Playfair Display",Georgia,serif;font-size:clamp(19px,2.3vw,23px);line-height:1.35;letter-spacing:-.005em;color:var(--text)}
+.gl-note small{display:block;margin-bottom:8px;font-family:inherit;font-family:"Inter",system-ui,sans-serif;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--acc2)}
 .gl-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
 .gl-tabs{display:flex;gap:6px}
 .gl-tabs button,.gl-reset{font:inherit;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-variant-numeric:tabular-nums;color:var(--muted);background:none;border:1px solid var(--line);padding:6px 12px;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
@@ -378,7 +378,7 @@ button.cta:disabled{opacity:.5;cursor:default;transform:none}
     </div>
     <div class="grade">
       <div class="bar"><span>Colour · Grade</span><b>DaVinci</b></div>
-      <p class="gl-note">Your turn: slide the controls and grade these frames yourself, just for fun.</p>
+      <p class="gl-note"><small>✦ Interactive · Try it</small>Pick a frame and make it yours drag the sliders and play with the mood.</p>
       <div class="gl-row"><div class="gl-tabs" id="gTabs" role="tablist" aria-label="Choose a frame"></div><button class="gl-reset" id="gReset" type="button">Reset</button></div>
       <div class="gv" id="gv"><canvas id="gc" width="880" height="660" role="img" aria-label="Frame 1, being colour graded"></canvas><div class="live"><i></i>Live grade</div><div class="gl-msg" id="gMsg" role="status" hidden></div><div class="vals" id="gVals"></div></div>
       <div class="gl-sl" id="gSl"></div>
